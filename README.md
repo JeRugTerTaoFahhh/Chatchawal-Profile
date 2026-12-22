@@ -29,7 +29,7 @@ A 2D platformer through Earth, Heaven and Hell, built by a team of four.
 
 `Java 21` `Swing`
 
-### PunCourse101
+### [PunCourse101](https://github.com/JeRugTerTaoFahhh/PunCourse101)
 
 A console course management system. Academic project, 2025.
 
